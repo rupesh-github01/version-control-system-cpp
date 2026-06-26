@@ -1,0 +1,3 @@
+/Users/ten/Documents/VCS/build/CMakeFiles/cvcs.dir
+/Users/ten/Documents/VCS/build/CMakeFiles/edit_cache.dir
+/Users/ten/Documents/VCS/build/CMakeFiles/rebuild_cache.dir

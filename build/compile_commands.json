@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/main.cpp.o -c /Users/ten/Documents/VCS/src/main.cpp",
+  "file": "/Users/ten/Documents/VCS/src/main.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/cli_parser.cpp.o -c /Users/ten/Documents/VCS/src/cli_parser.cpp",
+  "file": "/Users/ten/Documents/VCS/src/cli_parser.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/cli_parser.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/crypto.cpp.o -c /Users/ten/Documents/VCS/src/crypto.cpp",
+  "file": "/Users/ten/Documents/VCS/src/crypto.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/crypto.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/compression.cpp.o -c /Users/ten/Documents/VCS/src/compression.cpp",
+  "file": "/Users/ten/Documents/VCS/src/compression.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/compression.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/repository.cpp.o -c /Users/ten/Documents/VCS/src/repository.cpp",
+  "file": "/Users/ten/Documents/VCS/src/repository.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/repository.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/object.cpp.o -c /Users/ten/Documents/VCS/src/object.cpp",
+  "file": "/Users/ten/Documents/VCS/src/object.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/object.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/index.cpp.o -c /Users/ten/Documents/VCS/src/index.cpp",
+  "file": "/Users/ten/Documents/VCS/src/index.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/index.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/diff.cpp.o -c /Users/ten/Documents/VCS/src/diff.cpp",
+  "file": "/Users/ten/Documents/VCS/src/diff.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/diff.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/utils.cpp.o -c /Users/ten/Documents/VCS/src/utils.cpp",
+  "file": "/Users/ten/Documents/VCS/src/utils.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/utils.cpp.o"
+},
+{
+  "directory": "/Users/ten/Documents/VCS/build",
+  "command": "/usr/bin/clang++  -I/Users/ten/Documents/VCS/src -g -std=c++17 -arch arm64 -Wall -Wextra -Wpedantic -Werror -O2 -o CMakeFiles/cvcs.dir/src/test_runner.cpp.o -c /Users/ten/Documents/VCS/src/test_runner.cpp",
+  "file": "/Users/ten/Documents/VCS/src/test_runner.cpp",
+  "output": "CMakeFiles/cvcs.dir/src/test_runner.cpp.o"
+}
+]
